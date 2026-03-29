@@ -393,8 +393,8 @@ const App: React.FC = () => {
             <div className="w-full md:w-1/2 relative">
               <div className="absolute -top-12 -left-12 caveat-brush text-white/5 text-9xl select-none">Soul</div>
               <div className="relative z-10 grid grid-cols-2 gap-4">
-                <img className="rounded-lg shadow-2xl opacity-80 hover:opacity-100 transition-opacity" data-alt="Close up of traditional Dokra brass craft with intricate tribal patterns, warm metallic finish, studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI02evvlwcliYtdh3v6vzEFtMwC1Nq0jyopzfo9uErLQfVwWHi7Z1PH5FdZ0CULPmf_lgQPvQk_vzsNd8iqOAbY34PIMmyRiy97C9jhx9wZbzucNj8oU2tRnBhyCsfCztbj4UNdGOemyRKKMotxKyquplvbNkeg3nVcu7Lhq6bYut8El0uJnTREE7ehQONFrx7kVhvxhyWfuMSJE5ndGA8qg5IaS7d-9-8HaBVPxAg5NrI0pVmNsu17tORjlEHgZlYIvVWzM0_ielQ" />
-                <img className="rounded-lg translate-y-12 opacity-80 hover:opacity-100 transition-opacity" data-alt="Action shot of a tribal dance performance, colorful feathers and beaded costumes, blurred motion of drums" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAcDJvucuKzBRvSwd1ZhlDDlanjxU1tPkpZhFLp4fiJ3YqzCnCfJ1Um6RHKRDH00-zjfs2yOeDM0wkzIHdOIsUAmdVOEDzK2c7oYE-mALHw5O4ymMRGEl_LyM_WI4XBpm20kOZV5zcWznFs_7alrnq6-RJ8sQvVILLEEDuSb-oWeYeY5aCX79GCarX5fFi20I5Sftht6zXfLoqMu4uXGxBchkRKIKcZiRtYeb7cgnSIVXjppSnVKVbIUwMc-lDV6LwNMTWKk1YfF1v" />
+                <img className="rounded-lg shadow-2xl opacity-80 hover:opacity-100 transition-opacity" src="/odissi.jpeg" alt="Odissi Classical Dance" />
+                <img className="rounded-lg translate-y-12 opacity-80 hover:opacity-100 transition-opacity" src="/folk.jpeg" alt="Tribal Folk Dance" />
               </div>
             </div>
             <div className="w-full md:w-1/2">
