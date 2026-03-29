@@ -211,10 +211,10 @@ const App: React.FC = () => {
               loop
               muted
               playsInline
+              preload="auto"
+              src="/hropage.mp4"
               className="w-full h-full object-cover"
-            >
-              <source src="/hropage.mp4" type="video/mp4" />
-            </video>
+            />
             <div className="absolute inset-0 bg-primary/30 mix-blend-multiply"></div>
           </div>
           <div className="relative z-10 px-6 md:px-24 w-full max-w-5xl">
